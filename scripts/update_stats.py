@@ -72,4 +72,22 @@ for i, (name, n) in enumerate(shown):
 o.append(f'<text x="{PAD}" y="{H-12}" {font} font-size="11" fill="#6e7681">top languages across my public and private repositories; public part updated daily</text>')
 o.append("</svg>")
 open(os.path.join(HERE, "..", "assets", "stats.svg"), "w").write("\n".join(o))
+
+# language badges with their share, written into README.md between the stack markers
+BADGES = {"Rust": ("Rust", "dea584", "rust", "black"), "C": ("C", "555555", "c", "white"), "C++": ("C%2B%2B", "00599C", "cplusplus", "white"),
+          "Cuda": ("CUDA", "76b900", "nvidia", "black"), "Python": ("Python", "3572A5", "python", "white"), "Shell": ("Shell", "89e051", "gnubash", "black"),
+          "Zig": ("Zig", "ec915c", "zig", "black"), "Assembly": ("ASM", "6E4C13", "", "white")}
+tags = []
+for name, n in sorted(langs.items(), key=lambda kv: -kv[1]):
+    if name in BADGES:
+        label, color, logo, lc = BADGES[name]
+        pct = 100 * n / total
+        shown_pct = f"{pct:.1f}%25" if pct >= 0.1 else "%3C0.1%25"
+        tags.append(f'<img alt="{label.replace("%2B", "+")} {"<0.1%" if pct < 0.1 else f"{pct:.1f}%"}" src="https://img.shields.io/badge/{label}-{shown_pct}-{color}?style=for-the-badge' + (f'&logo={logo}' if logo else '') + f'&logoColor={lc}">')
+rd = os.path.join(HERE, "..", "README.md")
+txt = open(rd).read()
+a, b = "<!-- stack:start -->", "<!-- stack:end -->"
+if a in txt and b in txt:
+    txt = txt[:txt.index(a) + len(a)] + "\n" + " ".join(tags) + "\n" + txt[txt.index(b):]
+    open(rd, "w").write(txt)
 print(f"{len(repos)} repos, {stars} stars, {user['followers']} followers; " + ", ".join(f"{k} {100*v/total:.0f}%" for k, v in shown))
