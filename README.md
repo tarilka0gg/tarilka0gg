@@ -19,7 +19,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 - Gentoo and OpenRC on a laptop I tune myself (kernel, power, GPU), so the tools come from things I actually needed.
 - Programs in the same family look alike: GTK4 and libadwaita, one language setting, English by default.
 - Every project has screenshots and a README that says what was tested and what was not.
-- I work with [**BreezyOps Development Labs**](https://github.com/breezyops-devlabs), founded by Daniel Robbins, the creator of Gentoo and Funtoo: testing, bug reports, fixes and work in the company's repositories. More below in [Upstream work](#upstream-work).
+- I work with [**BreezyOps Development Labs**](https://github.com/breezyops-devlabs), where I am a co-founder of several projects and a founding engineer, working with Daniel Robbins, the creator of Gentoo and Funtoo. More below in [Upstream work](#upstream-work).
 
 ## What I am building
 
@@ -62,15 +62,15 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 
 <div align="center">
 
-<img src="assets/stats.svg" alt="repositories, stars, followers and the languages I use" width="760">
+<img src="assets/stats.svg" alt="public and private repositories, stars, followers and the languages I use" width="760">
 
 </div>
 
 ## Upstream work
 
-I work with [BreezyOps Development Labs](https://github.com/breezyops-devlabs), the company of
-[Daniel Robbins](https://github.com/danielrobbins) (creator of Gentoo and Funtoo): testing, bug reports and fixes for his
-open-source projects, plus work in the company's own repositories.
+I am a co-founder of several projects at [BreezyOps Development Labs](https://github.com/breezyops-devlabs) and a founding engineer
+there, together with [Daniel Robbins](https://github.com/danielrobbins) (creator of Gentoo and Funtoo). Most of that work is in the
+company's private repositories, which are counted in the numbers above. In public, I send fixes to his open-source projects:
 
 | Project | What I sent |
 |---|---|

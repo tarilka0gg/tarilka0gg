@@ -1,0 +1,24 @@
+{
+ "forks": 0,
+ "languages": {
+  "Assembly": 62540,
+  "C": 111642780,
+  "C++": 19856544,
+  "CSS": 10282,
+  "Cuda": 5232939,
+  "Dockerfile": 659,
+  "HTML": 24746,
+  "JavaScript": 9203,
+  "Kotlin": 509072,
+  "Linker Script": 11301,
+  "Makefile": 135946,
+  "NASL": 12123,
+  "PLpgSQL": 8118,
+  "Pawn": 16014,
+  "Python": 5294931,
+  "Rust": 1256988,
+  "Shell": 1001412,
+  "Zig": 368624
+ },
+ "repos": 6
+}
