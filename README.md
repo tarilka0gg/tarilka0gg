@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal.svg" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, ls ~/projects" width="760">
+<img src="assets/terminal.svg" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
 
 <br>
 
