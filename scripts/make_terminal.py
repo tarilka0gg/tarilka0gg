@@ -4,7 +4,7 @@ import os
 from xml.sax.saxutils import escape
 
 # (command, [output lines as (text, colour)])
-C_OUT, C_HI, C_DIM = "#79c0ff", "#f0abfc", "#8b949e"
+C_OUT, C_HI, C_DIM = "#c9d1d9", "#d2a8ff", "#8b949e"
 LINES = [
     ("whoami", [("tarilka0gg: co-founder and founding engineer at BreezyOps", C_OUT)]),
     ("echo $DISTRO", [("Simple Linux (Gentoo underneath, its own installer)", C_OUT)]),
@@ -12,16 +12,16 @@ LINES = [
     ("ls ~/projects", [("simple-linux  gentoo-installer  ustan  portage-store  tui-shim  Ring-2Zero", C_OUT)]),
 ]
 W, CW, FS, LH, TOP, PAD = 760, 9.6, 16, 24, 62, 28
-PROMPT = [("tarilka0gg@gentoo", "#22d3ee"), (" ~ ", "#a78bfa"), ("$ ", "#7ee787")]
+PROMPT = [("tarilka0gg@gentoo", "#3fb950"), (" ~ ", "#58a6ff"), ("$ ", "#8b949e")]
 PW = sum(len(t) for t, _ in PROMPT) * CW
 FONT = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
 rows = sum(1 + len(o) for _, o in LINES) + 1
 H = int(TOP + rows * LH + 22)
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Terminal: {escape(", ".join(c for c, _ in LINES))}">',
-     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1722"/><stop offset="1" stop-color="#1a1530"/></linearGradient>',
-     '<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>',
-     f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)"/><rect width="{W}" height="4" rx="2" fill="url(#bar)"/>',
-     '<circle cx="26" cy="26" r="6" fill="#ff5f56"/><circle cx="46" cy="26" r="6" fill="#ffbd2e"/><circle cx="66" cy="26" r="6" fill="#27c93f"/>',
+     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient>',
+     '<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f6feb"/><stop offset="1" stop-color="#58a6ff"/></linearGradient></defs>',
+     f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)" stroke="#30363d"/><rect width="{W}" height="4" rx="2" fill="url(#bar)"/>',
+     '<circle cx="26" cy="26" r="6" fill="#ff7b72"/><circle cx="46" cy="26" r="6" fill="#d29922"/><circle cx="66" cy="26" r="6" fill="#3fb950"/>',
      f'<text x="{W/2}" y="31" fill="#8b949e" {FONT} font-size="13" text-anchor="middle">tarilka0gg@gentoo: ~</text>']
 
 def prompt(y, t):

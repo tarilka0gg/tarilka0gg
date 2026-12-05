@@ -52,9 +52,9 @@ stars = sum(r["stargazers_count"] for r in repos)
 W, H, PAD = 760, 230, 28
 font = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub statistics of {USER}">',
-     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1722"/><stop offset="1" stop-color="#1a1530"/></linearGradient>',
+     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient>',
      f'<clipPath id="bar"><rect x="{PAD}" y="118" width="{W-2*PAD}" height="14" rx="7"/></clipPath></defs>',
-     f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)"/>']
+     f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)" stroke="#30363d"/>']
 for i, (label, value) in enumerate([("public repos", len(repos)), ("private repos", priv["repos"]), ("forks", forks), ("stars earned", stars), ("followers", user["followers"])]):
     x = PAD + i * 140
     o.append(f'<text x="{x}" y="62" {font} font-size="38" font-weight="700" fill="#e6edf3">{value}</text>')

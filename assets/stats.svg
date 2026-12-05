@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-label="GitHub statistics of tarilka0gg">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1722"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
 <clipPath id="bar"><rect x="28" y="118" width="704" height="14" rx="7"/></clipPath></defs>
-<rect width="760" height="230" rx="14" fill="url(#bg)"/>
+<rect width="760" height="230" rx="14" fill="url(#bg)" stroke="#30363d"/>
 <text x="28" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">17</text>
 <text x="28" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">public repos</text>
 <text x="168" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">6</text>
