@@ -68,7 +68,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 
 <div align="center">
 
-<img src="assets/stats.svg" alt="public and private repositories, stars, followers and the languages I use" width="760">
+<img src="assets/stats.svg?v=2" alt="public and private repositories, stars, followers and the languages I use" width="760">
 
 </div>
 

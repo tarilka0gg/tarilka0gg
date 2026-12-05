@@ -89,5 +89,8 @@ txt = open(rd).read()
 a, b = "<!-- stack:start -->", "<!-- stack:end -->"
 if a in txt and b in txt:
     txt = txt[:txt.index(a) + len(a)] + "\n" + " ".join(tags) + "\n" + txt[txt.index(b):]
+    # the date in the image URL makes GitHub fetch the freshly built card instead of a cached one
+    import datetime, re
+    txt = re.sub(r"assets/stats\.svg(\?v=[\w-]*)?", "assets/stats.svg?v=" + datetime.date.today().isoformat(), txt)
     open(rd, "w").write(txt)
 print(f"{len(repos)} repos, {stars} stars, {user['followers']} followers; " + ", ".join(f"{k} {100*v/total:.0f}%" for k, v in shown))
