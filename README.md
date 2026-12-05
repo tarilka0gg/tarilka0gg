@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/terminal.svg?v=3" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
+<img src="assets/terminal.svg?v=2" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
 
 <br>
 
-<a href="https://github.com/tarilka0gg?tab=followers"><img alt="followers" src="https://img.shields.io/github/followers/tarilka0gg?style=for-the-badge&logo=github&color=D1BEA1&labelColor=271b10"></a>
-<a href="https://github.com/tarilka0gg/simple-linux/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/tarilka0gg/simple-linux?style=for-the-badge&label=Simple%20Linux&color=D1BEA1&labelColor=271b10"></a>
-<a href="https://github.com/tarilka0gg?tab=repositories"><img alt="repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftarilka0gg&query=%24.public_repos&style=for-the-badge&label=repositories&color=D1BEA1&labelColor=271b10"></a>
-<a href="https://tarilka0gg.github.io"><img alt="website" src="https://img.shields.io/badge/site-tarilka0gg.github.io-D1BEA1?style=for-the-badge&logo=githubpages&logoColor=EAD6B5&labelColor=271b10"></a>
+<a href="https://github.com/tarilka0gg?tab=followers"><img alt="followers" src="https://img.shields.io/github/followers/tarilka0gg?style=for-the-badge&logo=github&color=7c5cff&labelColor=1a1530"></a>
+<a href="https://github.com/tarilka0gg/simple-linux/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/tarilka0gg/simple-linux?style=for-the-badge&label=Simple%20Linux&color=22d3ee&labelColor=1a1530"></a>
+<a href="https://github.com/tarilka0gg?tab=repositories"><img alt="repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftarilka0gg&query=%24.public_repos&style=for-the-badge&label=repositories&color=7ee787&labelColor=1a1530"></a>
+<a href="https://tarilka0gg.github.io"><img alt="website" src="https://img.shields.io/badge/site-tarilka0gg.github.io-f0abfc?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1a1530"></a>
 
 </div>
 
@@ -55,10 +55,10 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 <div align="center">
 
 <!-- stack:start -->
-<img alt="C 74.5%" src="https://img.shields.io/badge/C-74.5%25-EAD6B5?style=for-the-badge&labelColor=271b10&logo=c&logoColor=EAD6B5"> <img alt="C++ 13.3%" src="https://img.shields.io/badge/C%2B%2B-13.3%25-D8C5A6?style=for-the-badge&labelColor=271b10&logo=cplusplus&logoColor=EAD6B5"> <img alt="Python 3.8%" src="https://img.shields.io/badge/Python-3.8%25-D1BEA1?style=for-the-badge&labelColor=271b10&logo=python&logoColor=EAD6B5"> <img alt="CUDA 3.5%" src="https://img.shields.io/badge/CUDA-3.5%25-C8B699?style=for-the-badge&labelColor=271b10&logo=nvidia&logoColor=EAD6B5"> <img alt="Rust 2.9%" src="https://img.shields.io/badge/Rust-2.9%25-B6A58A?style=for-the-badge&labelColor=271b10&logo=rust&logoColor=EAD6B5"> <img alt="Shell 1.1%" src="https://img.shields.io/badge/Shell-1.1%25-AD9C82?style=for-the-badge&labelColor=271b10&logo=gnubash&logoColor=EAD6B5"> <img alt="Zig 0.3%" src="https://img.shields.io/badge/Zig-0.3%25-9a8b74?style=for-the-badge&labelColor=271b10&logo=zig&logoColor=EAD6B5"> <img alt="ASM <0.1%" src="https://img.shields.io/badge/ASM-%3C0.1%25-75695f?style=for-the-badge&labelColor=271b10">
+<img alt="C 74.5%" src="https://img.shields.io/badge/C-74.5%25-555555?style=for-the-badge&logo=c&logoColor=white"> <img alt="C++ 13.3%" src="https://img.shields.io/badge/C%2B%2B-13.3%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"> <img alt="Python 3.8%" src="https://img.shields.io/badge/Python-3.8%25-3572A5?style=for-the-badge&logo=python&logoColor=white"> <img alt="CUDA 3.5%" src="https://img.shields.io/badge/CUDA-3.5%25-76b900?style=for-the-badge&logo=nvidia&logoColor=black"> <img alt="Rust 2.9%" src="https://img.shields.io/badge/Rust-2.9%25-dea584?style=for-the-badge&logo=rust&logoColor=black"> <img alt="Shell 1.1%" src="https://img.shields.io/badge/Shell-1.1%25-89e051?style=for-the-badge&logo=gnubash&logoColor=black"> <img alt="Zig 0.3%" src="https://img.shields.io/badge/Zig-0.3%25-ec915c?style=for-the-badge&logo=zig&logoColor=black"> <img alt="ASM <0.1%" src="https://img.shields.io/badge/ASM-%3C0.1%25-6E4C13?style=for-the-badge&logoColor=white">
 <!-- stack:end -->
 
-<img alt="ROCm" src="https://img.shields.io/badge/ROCm-AD9C82?style=for-the-badge&logo=amd&logoColor=EAD6B5&labelColor=271b10"> <img alt="Linux" src="https://img.shields.io/badge/Linux-AD9C82?style=for-the-badge&logo=linux&logoColor=EAD6B5&labelColor=271b10"> <img alt="Gentoo" src="https://img.shields.io/badge/Gentoo-AD9C82?style=for-the-badge&logo=gentoo&logoColor=EAD6B5&labelColor=271b10"> <img alt="Wayland" src="https://img.shields.io/badge/Wayland-AD9C82?style=for-the-badge&logo=wayland&logoColor=EAD6B5&labelColor=271b10">
+<img alt="ROCm" src="https://img.shields.io/badge/ROCm-ed1c24?style=for-the-badge&logo=amd&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"> <img alt="Gentoo" src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"> <img alt="Wayland" src="https://img.shields.io/badge/Wayland-ffbc00?style=for-the-badge&logo=wayland&logoColor=black">
 
 <sub>Language shares are bytes of code in my public and private repositories (forks excluded), same data as the card below.</sub>
 
@@ -88,14 +88,14 @@ company's private repositories, which are counted in the numbers above. In publi
 
 | Repository | What it is | |
 |---|---|---|
-| [**simple-locale**](https://github.com/tarilka0gg/simple-locale) | One language setting for all my programs: a shared locale.toml, English by default. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-locale?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**simple-linux-binhost**](https://github.com/tarilka0gg/simple-linux-binhost) | Signed binary packages Gentoo's own binhost lacks: niri, Noctalia, ghostty. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-binhost?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**simple-linux-configs**](https://github.com/tarilka0gg/simple-linux-configs) | Clean default configs for niri, Hyprland, Sway, Labwc, MangoWC, dwl and more, paired with Noctalia. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-configs?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**kernel-matrix**](https://github.com/tarilka0gg/kernel-matrix) | A matrix of Linux kernel configs: CPU x GPU x platform x EC x modem, merged from Kconfig fragments. | ![stars](https://img.shields.io/github/stars/tarilka0gg/kernel-matrix?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**telegram-helper-rs**](https://github.com/tarilka0gg/telegram-helper-rs) | A Rust rewrite of a Telegram helper: userbot, control bot, localhost dashboard, Zig SIMD helpers. | ![stars](https://img.shields.io/github/stars/tarilka0gg/telegram-helper-rs?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**system-lab**](https://github.com/tarilka0gg/system-lab) | Laptop lab notes: BIOS unlock, undervolting, RAPL/EC turbo, Clang + AutoFDO kernel builds. | ![stars](https://img.shields.io/github/stars/tarilka0gg/system-lab?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**power-scripts**](https://github.com/tarilka0gg/power-scripts) | Deep-idle power management scripts for a Victus 16 laptop (OpenRC, niri). | ![stars](https://img.shields.io/github/stars/tarilka0gg/power-scripts?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
-| [**gpu-undervolt**](https://github.com/tarilka0gg/gpu-undervolt) | NVIDIA laptop GPU clock offset at boot through a throwaway headless Xorg. | ![stars](https://img.shields.io/github/stars/tarilka0gg/gpu-undervolt?style=flat-square&color=AD9C82&labelColor=271b10&label=%E2%98%85) |
+| [**simple-locale**](https://github.com/tarilka0gg/simple-locale) | One language setting for all my programs: a shared locale.toml, English by default. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-locale?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**simple-linux-binhost**](https://github.com/tarilka0gg/simple-linux-binhost) | Signed binary packages Gentoo's own binhost lacks: niri, Noctalia, ghostty. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-binhost?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**simple-linux-configs**](https://github.com/tarilka0gg/simple-linux-configs) | Clean default configs for niri, Hyprland, Sway, Labwc, MangoWC, dwl and more, paired with Noctalia. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-configs?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**kernel-matrix**](https://github.com/tarilka0gg/kernel-matrix) | A matrix of Linux kernel configs: CPU x GPU x platform x EC x modem, merged from Kconfig fragments. | ![stars](https://img.shields.io/github/stars/tarilka0gg/kernel-matrix?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**telegram-helper-rs**](https://github.com/tarilka0gg/telegram-helper-rs) | A Rust rewrite of a Telegram helper: userbot, control bot, localhost dashboard, Zig SIMD helpers. | ![stars](https://img.shields.io/github/stars/tarilka0gg/telegram-helper-rs?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**system-lab**](https://github.com/tarilka0gg/system-lab) | Laptop lab notes: BIOS unlock, undervolting, RAPL/EC turbo, Clang + AutoFDO kernel builds. | ![stars](https://img.shields.io/github/stars/tarilka0gg/system-lab?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**power-scripts**](https://github.com/tarilka0gg/power-scripts) | Deep-idle power management scripts for a Victus 16 laptop (OpenRC, niri). | ![stars](https://img.shields.io/github/stars/tarilka0gg/power-scripts?style=flat-square&color=7c5cff&label=%E2%98%85) |
+| [**gpu-undervolt**](https://github.com/tarilka0gg/gpu-undervolt) | NVIDIA laptop GPU clock offset at boot through a throwaway headless Xorg. | ![stars](https://img.shields.io/github/stars/tarilka0gg/gpu-undervolt?style=flat-square&color=7c5cff&label=%E2%98%85) |
 
 ## Say hi
 
