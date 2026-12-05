@@ -7,6 +7,7 @@
 <a href="https://github.com/tarilka0gg?tab=followers"><img alt="followers" src="https://img.shields.io/github/followers/tarilka0gg?style=for-the-badge&logo=github&color=7c5cff&labelColor=1a1530"></a>
 <a href="https://github.com/tarilka0gg/simple-linux/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/tarilka0gg/simple-linux?style=for-the-badge&label=Simple%20Linux&color=22d3ee&labelColor=1a1530"></a>
 <a href="https://github.com/tarilka0gg?tab=repositories"><img alt="repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftarilka0gg&query=%24.public_repos&style=for-the-badge&label=repositories&color=7ee787&labelColor=1a1530"></a>
+<a href="https://tarilka0gg.github.io"><img alt="website" src="https://img.shields.io/badge/site-tarilka0gg.github.io-f0abfc?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1a1530"></a>
 
 </div>
 
@@ -18,6 +19,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 - Gentoo and OpenRC on a laptop I tune myself (kernel, power, GPU), so the tools come from things I actually needed.
 - Programs in the same family look alike: GTK4 and libadwaita, one language setting, English by default.
 - Every project has screenshots and a README that says what was tested and what was not.
+- I work with [**BreezyOps Development Labs**](https://github.com/breezyops-devlabs), founded by Daniel Robbins, the creator of Gentoo and Funtoo: testing, bug reports, fixes and work in the company's repositories. More below in [Upstream work](#upstream-work).
 
 ## What I am building
 
@@ -52,7 +54,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 
 <div align="center">
 
-<img alt="Rust" src="https://img.shields.io/badge/Rust-dea584?style=for-the-badge&logo=rust&logoColor=black"> <img alt="Zig" src="https://img.shields.io/badge/Zig-ec915c?style=for-the-badge&logo=zig&logoColor=black"> <img alt="Shell" src="https://img.shields.io/badge/Shell-89e051?style=for-the-badge&logo=gnubash&logoColor=black"> <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=black"> <img alt="Gentoo" src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"> <img alt="Wayland" src="https://img.shields.io/badge/Wayland-ffbc00?style=for-the-badge&logo=wayland&logoColor=black"> <img alt="GTK4" src="https://img.shields.io/badge/GTK4%20%2B%20libadwaita-4a86cf?style=for-the-badge&logo=gtk&logoColor=white"> <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white"> <img alt="OpenRC" src="https://img.shields.io/badge/OpenRC-2f6f8f?style=for-the-badge&logoColor=white">
+<img alt="Rust" src="https://img.shields.io/badge/Rust-dea584?style=for-the-badge&logo=rust&logoColor=black"> <img alt="Zig" src="https://img.shields.io/badge/Zig-ec915c?style=for-the-badge&logo=zig&logoColor=black"> <img alt="Shell" src="https://img.shields.io/badge/Shell-89e051?style=for-the-badge&logo=gnubash&logoColor=black"> <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"> <img alt="CUDA" src="https://img.shields.io/badge/CUDA-76b900?style=for-the-badge&logo=nvidia&logoColor=black"> <img alt="ASM" src="https://img.shields.io/badge/ASM-6E4C13?style=for-the-badge&logoColor=white"> <img alt="ROCm" src="https://img.shields.io/badge/ROCm-ed1c24?style=for-the-badge&logo=amd&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"> <img alt="Gentoo" src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"> <img alt="Wayland" src="https://img.shields.io/badge/Wayland-ffbc00?style=for-the-badge&logo=wayland&logoColor=black">
 
 </div>
 
@@ -91,7 +93,8 @@ open-source projects, plus work in the company's own repositories.
 
 ## Say hi
 
-Issues and ideas are welcome in any repository above. Releases and release notes live in
+Issues and ideas are welcome in any repository above. My personal site is
+[tarilka0gg.github.io](https://tarilka0gg.github.io); releases and release notes live in
 [Simple Linux releases](https://github.com/tarilka0gg/simple-linux/releases).
 
 <sub>The terminal at the top is an animated SVG; the numbers card is rebuilt every day by <code>scripts/update_stats.py</code> in a GitHub Action.</sub>
