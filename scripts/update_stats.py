@@ -9,8 +9,8 @@ ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 USER = ARGS[0] if ARGS else "tarilka0gg"
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRIVATE = os.path.join(HERE, "..", "assets", "private.json")
-COLORS = {"Rust": "#dea584", "Shell": "#89e051", "Python": "#3572A5", "Zig": "#ec915c", "JavaScript": "#f1e05a", "CSS": "#663399",
-          "HTML": "#e34c26", "Go": "#00ADD8", "C": "#555555", "C++": "#f34b7d", "Cuda": "#76b900", "Assembly": "#6E4C13", "Cython": "#fedf5b", "Nix": "#7e7eff", "Makefile": "#427819"}
+COLORS = {"C": "#EAD6B5", "C++": "#AD9C82", "Python": "#D1BEA1", "Cuda": "#75695f", "Rust": "#C8B699", "Shell": "#B6A58A", "Zig": "#D8C5A6",
+          "Other": "#c9c6c3"}
 
 def api(path):
     req = urllib.request.Request("https://api.github.com" + path, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-stats"})
@@ -52,38 +52,37 @@ stars = sum(r["stargazers_count"] for r in repos)
 W, H, PAD = 760, 230, 28
 font = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub statistics of {USER}">',
-     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1722"/><stop offset="1" stop-color="#1a1530"/></linearGradient>',
+     '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#271b10"/><stop offset="1" stop-color="#33261a"/></linearGradient>',
      f'<clipPath id="bar"><rect x="{PAD}" y="118" width="{W-2*PAD}" height="14" rx="7"/></clipPath></defs>',
      f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)"/>']
 for i, (label, value) in enumerate([("public repos", len(repos)), ("private repos", priv["repos"]), ("forks", forks), ("stars earned", stars), ("followers", user["followers"])]):
     x = PAD + i * 140
-    o.append(f'<text x="{x}" y="62" {font} font-size="38" font-weight="700" fill="#e6edf3">{value}</text>')
-    o.append(f'<text x="{x}" y="86" {font} font-size="14" fill="#8b949e">{label}</text>')
+    o.append(f'<text x="{x}" y="62" {font} font-size="38" font-weight="700" fill="#EAD6B5">{value}</text>')
+    o.append(f'<text x="{x}" y="86" {font} font-size="14" fill="#AD9C82">{label}</text>')
 x = PAD
 for name, n in shown:
     w = (W - 2 * PAD) * n / total
-    o.append(f'<rect x="{x:.1f}" y="118" width="{w:.1f}" height="14" fill="{COLORS.get(name, "#8b949e")}" clip-path="url(#bar)"/>')
+    o.append(f'<rect x="{x:.1f}" y="118" width="{w:.1f}" height="14" fill="{COLORS.get(name, "#c9c6c3")}" stroke="#271b10" stroke-width="2" clip-path="url(#bar)"/>')
     x += w
 for i, (name, n) in enumerate(shown):
     cx = PAD + (i % 4) * 178
     cy = 166 + (i // 4) * 26
-    o.append(f'<circle cx="{cx+6}" cy="{cy-5}" r="6" fill="{COLORS.get(name, "#8b949e")}"/>')
-    o.append(f'<text x="{cx+18}" y="{cy}" {font} font-size="13" fill="#c9d1d9">{name} {100*n/total:.1f}%</text>')
-o.append(f'<text x="{PAD}" y="{H-12}" {font} font-size="11" fill="#6e7681">top languages across my public and private repositories; public part updated daily</text>')
+    o.append(f'<circle cx="{cx+6}" cy="{cy-5}" r="6" fill="{COLORS.get(name, "#c9c6c3")}"/>')
+    o.append(f'<text x="{cx+18}" y="{cy}" {font} font-size="13" fill="#D1BEA1">{name} {100*n/total:.1f}%</text>')
+o.append(f'<text x="{PAD}" y="{H-12}" {font} font-size="11" fill="#75695f">top languages across my public and private repositories; public part updated daily</text>')
 o.append("</svg>")
 open(os.path.join(HERE, "..", "assets", "stats.svg"), "w").write("\n".join(o))
 
 # language badges with their share, written into README.md between the stack markers
-BADGES = {"Rust": ("Rust", "dea584", "rust", "black"), "C": ("C", "555555", "c", "white"), "C++": ("C%2B%2B", "00599C", "cplusplus", "white"),
-          "Cuda": ("CUDA", "76b900", "nvidia", "black"), "Python": ("Python", "3572A5", "python", "white"), "Shell": ("Shell", "89e051", "gnubash", "black"),
-          "Zig": ("Zig", "ec915c", "zig", "black"), "Assembly": ("ASM", "6E4C13", "", "white")}
+BADGES = {"Rust": ("Rust", "rust"), "C": ("C", "c"), "C++": ("C%2B%2B", "cplusplus"), "Cuda": ("CUDA", "nvidia"), "Python": ("Python", "python"),
+          "Shell": ("Shell", "gnubash"), "Zig": ("Zig", "zig"), "Assembly": ("ASM", "")}
+SHADES = ["EAD6B5", "D8C5A6", "D1BEA1", "C8B699", "B6A58A", "AD9C82", "9a8b74", "75695f"]
 tags = []
-for name, n in sorted(langs.items(), key=lambda kv: -kv[1]):
-    if name in BADGES:
-        label, color, logo, lc = BADGES[name]
-        pct = 100 * n / total
-        shown_pct = f"{pct:.1f}%25" if pct >= 0.1 else "%3C0.1%25"
-        tags.append(f'<img alt="{label.replace("%2B", "+")} {"<0.1%" if pct < 0.1 else f"{pct:.1f}%"}" src="https://img.shields.io/badge/{label}-{shown_pct}-{color}?style=for-the-badge' + (f'&logo={logo}' if logo else '') + f'&logoColor={lc}">')
+for k, (name, n) in enumerate((nm, v) for nm, v in sorted(langs.items(), key=lambda kv: -kv[1]) if nm in BADGES):
+    label, logo = BADGES[name]
+    pct = 100 * n / total
+    shown_pct = f"{pct:.1f}%25" if pct >= 0.1 else "%3C0.1%25"
+    tags.append(f'<img alt="{label.replace("%2B", "+")} {"<0.1%" if pct < 0.1 else f"{pct:.1f}%"}" src="https://img.shields.io/badge/{label}-{shown_pct}-{SHADES[min(k, 7)]}?style=for-the-badge&labelColor=271b10' + (f'&logo={logo}&logoColor=EAD6B5' if logo else '') + '">')
 rd = os.path.join(HERE, "..", "README.md")
 txt = open(rd).read()
 a, b = "<!-- stack:start -->", "<!-- stack:end -->"
