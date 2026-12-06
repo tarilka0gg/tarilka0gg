@@ -55,7 +55,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 <div align="center">
 
 <!-- stack:start -->
-<img alt="C 74.5%" src="https://img.shields.io/badge/C-74.5%25-555555?style=for-the-badge&logo=c&logoColor=white"> <img alt="C++ 13.3%" src="https://img.shields.io/badge/C%2B%2B-13.3%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"> <img alt="Python 3.8%" src="https://img.shields.io/badge/Python-3.8%25-3572A5?style=for-the-badge&logo=python&logoColor=white"> <img alt="CUDA 3.5%" src="https://img.shields.io/badge/CUDA-3.5%25-76b900?style=for-the-badge&logo=nvidia&logoColor=black"> <img alt="Rust 2.9%" src="https://img.shields.io/badge/Rust-2.9%25-dea584?style=for-the-badge&logo=rust&logoColor=black"> <img alt="Shell 1.1%" src="https://img.shields.io/badge/Shell-1.1%25-89e051?style=for-the-badge&logo=gnubash&logoColor=black"> <img alt="Zig 0.3%" src="https://img.shields.io/badge/Zig-0.3%25-ec915c?style=for-the-badge&logo=zig&logoColor=black"> <img alt="ASM <0.1%" src="https://img.shields.io/badge/ASM-%3C0.1%25-6E4C13?style=for-the-badge&logoColor=white">
+<img alt="C 74.5%" src="https://img.shields.io/badge/C-74.5%25-555555?style=for-the-badge&logo=c&logoColor=white"> <img alt="C++ 13.2%" src="https://img.shields.io/badge/C%2B%2B-13.2%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"> <img alt="Python 3.8%" src="https://img.shields.io/badge/Python-3.8%25-3572A5?style=for-the-badge&logo=python&logoColor=white"> <img alt="CUDA 3.5%" src="https://img.shields.io/badge/CUDA-3.5%25-76b900?style=for-the-badge&logo=nvidia&logoColor=black"> <img alt="Rust 2.9%" src="https://img.shields.io/badge/Rust-2.9%25-dea584?style=for-the-badge&logo=rust&logoColor=black"> <img alt="Shell 1.1%" src="https://img.shields.io/badge/Shell-1.1%25-89e051?style=for-the-badge&logo=gnubash&logoColor=black"> <img alt="Zig 0.3%" src="https://img.shields.io/badge/Zig-0.3%25-ec915c?style=for-the-badge&logo=zig&logoColor=black"> <img alt="ASM <0.1%" src="https://img.shields.io/badge/ASM-%3C0.1%25-6E4C13?style=for-the-badge&logoColor=white">
 <!-- stack:end -->
 
 <img alt="ROCm" src="https://img.shields.io/badge/ROCm-30363d?style=for-the-badge&logo=amd&logoColor=white&labelColor=161b22"> <img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=for-the-badge&logo=linux&logoColor=white&labelColor=161b22"> <img alt="Gentoo" src="https://img.shields.io/badge/Gentoo-30363d?style=for-the-badge&logo=gentoo&logoColor=white&labelColor=161b22"> <img alt="Wayland" src="https://img.shields.io/badge/Wayland-30363d?style=for-the-badge&logo=wayland&logoColor=white&labelColor=161b22">
@@ -68,7 +68,7 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-05" alt="public and private repositories, stars, followers and the languages I use" width="760">
+<img src="assets/stats.svg?v=2026-12-06" alt="public and private repositories, stars, followers and the languages I use" width="760">
 
 </div>
 
