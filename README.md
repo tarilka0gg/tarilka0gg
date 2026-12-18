@@ -41,11 +41,11 @@ installer, an app store for Portage, terminal helpers, a screen streamer. I also
     <td valign="top"><b><a href="https://github.com/tarilka0gg/portage-store">Portage Store</a></b><br><sub>An app store for Gentoo Portage: browse, search, USE flags, updates, a CLI companion on the same core.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/tarilka0gg/tui-shim"><img src="https://raw.githubusercontent.com/tarilka0gg/tui-shim/master/docs/img/picker.png" alt="tui-shim" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim"><img src="https://raw.githubusercontent.com/tarilka0gg/ustan/tui-shim/docs/img/picker.png" alt="tui-shim" width="100%"></a></td>
     <td width="50%"><a href="https://github.com/tarilka0gg/Ring-2Zero"><img src="https://raw.githubusercontent.com/tarilka0gg/Ring-2Zero/remaster/docs/img/stream.png" alt="Ring-2Zero" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/tui-shim">tui-shim</a></b><br><sub>Terminal apps that behave like desktop apps: launchers, icons, palette theming and a file picker for editors.</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim">tui-shim</a></b><br><sub>Terminal apps that behave like desktop apps: launchers, icons, palette theming and a file picker for editors.</sub></td>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/Ring-2Zero">Ring-2Zero</a></b><br><sub>A Wayland screen streamer over WebRTC with tile-based diff encoding: your desktop in a browser tab.</sub></td>
   </tr>
 </table>
