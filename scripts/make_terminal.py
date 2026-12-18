@@ -9,7 +9,7 @@ LINES = [
     ("whoami", [("tarilka0gg: co-founder and founding engineer at BreezyOps", C_OUT)]),
     ("echo $DISTRO", [("Simple Linux (Gentoo underneath, its own installer)", C_OUT)]),
     ("cat ~/.stack", [("C  C++  CUDA  ROCm  ASM  Rust  Zig  Python", C_HI)]),
-    ("ls ~/projects", [("simple-linux  gentoo-installer  ustan  portage-store  tui-shim  Ring-2Zero", C_OUT)]),
+    ("ls ~/projects", [("simple-linux  gentoo-installer  ustan  portage-store  underterm  ytcli  Ring-2Zero", C_OUT)]),
 ]
 W, CW, FS, LH, TOP, PAD = 760, 9.6, 16, 24, 62, 28
 PROMPT = [("tarilka0gg@gentoo", "#3fb950"), (" ~ ", "#58a6ff"), ("$ ", "#8b949e")]
