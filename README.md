@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal.svg?v=5" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
+<img src="assets/terminal.svg?v=6" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
 
 <br>
 
@@ -13,10 +13,9 @@
 
 ## About
 
-I write **Simple Linux**, a small distribution on top of Gentoo, and the Linux tools around it, mostly in **Rust**: an installer, an app
-installer, an app store for Portage, terminal helpers, a screen streamer. Lately also in **C**: my own terminal, **underterm**, and a family of
-[terminal apps](#terminal-apps) that draw pictures and video in it: a YouTube player, a music player and a Telegram, WhatsApp and
-Discord client. I also keep notes and write docs about how it all works.
+I write **Simple Linux**, a small distribution on top of Gentoo, and tools for Linux, mostly in **Rust** and lately in **C**: my own
+terminal, **underterm**, and a family of [terminal apps](#terminal-apps) that draw pictures and video in it: a YouTube player, a
+music player and a Telegram, WhatsApp and Discord client. I also keep notes and write docs about how it all works.
 
 - Gentoo and OpenRC on a laptop I tune myself (kernel, power, GPU), so the tools come from things I actually needed.
 - Programs in the same family look alike: GTK4 and libadwaita, one language setting, English by default.
@@ -28,27 +27,11 @@ Discord client. I also keep notes and write docs about how it all works.
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/tarilka0gg/simple-linux"><img src="https://raw.githubusercontent.com/tarilka0gg/simple-linux/main/docs/img/0.2.33/live-desktop.png" alt="Simple Linux" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/gentoo-installer"><img src="https://raw.githubusercontent.com/tarilka0gg/simple-linux/main/docs/img/0.2.33/07-software-expanded.png" alt="Installer" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/simple-linux">Simple Linux</a></b><br><sub>A small Gentoo-based live system with its own installer: online and offline ISOs, a kernel matched to your hardware, niri and Noctalia.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/gentoo-installer">Installer</a></b><br><sub>Text and GTK4 frontends over one Rust core. Flavors, software groups, screenshots of every program, resume after a failure.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/tarilka0gg/ustan"><img src="https://raw.githubusercontent.com/tarilka0gg/ustan/master/docs/img/manager.png" alt="ustan" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/portage-store"><img src="https://raw.githubusercontent.com/tarilka0gg/portage-store/master/docs/screenshots/explore.png" alt="Portage Store" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/ustan">ustan</a></b><br><sub>A Windows-style app installer for Linux: .deb, .rpm, AppImage, snap, Flatpak, .exe. No root, clean uninstall.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/portage-store">Portage Store</a></b><br><sub>An app store for Gentoo Portage: browse, search, USE flags, updates, a CLI companion on the same core.</sub></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim"><img src="https://raw.githubusercontent.com/tarilka0gg/ustan/tui-shim/docs/img/picker.png" alt="tui-shim" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/Ring-2Zero"><img src="https://raw.githubusercontent.com/tarilka0gg/Ring-2Zero/remaster/docs/img/stream.png" alt="Ring-2Zero" width="100%"></a></td>
   </tr>
   <tr>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/simple-linux">Simple Linux</a></b><br><sub>A small Gentoo-based live system: online and offline ISOs, a kernel matched to your hardware, niri and Noctalia.</sub></td>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim">tui-shim</a></b><br><sub>Terminal apps that behave like desktop apps: launchers, icons, palette theming and a file picker for editors.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/Ring-2Zero">Ring-2Zero</a></b><br><sub>A Wayland screen streamer over WebRTC with tile-based diff encoding: your desktop in a browser tab.</sub></td>
   </tr>
 </table>
 
