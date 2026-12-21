@@ -77,7 +77,7 @@ players that draw video and pictures in it. I also keep notes and write docs abo
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-20" alt="public and private repositories, stars, followers and the languages I use" width="760">
+<img src="assets/stats.svg?v=2026-12-21" alt="public and private repositories, stars, followers and the languages I use" width="760">
 
 </div>
 
