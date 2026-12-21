@@ -9,7 +9,7 @@ LINES = [
     ("whoami", [("tarilka0gg: co-founder and founding engineer at BreezyOps", C_OUT)]),
     ("echo $DISTRO", [("Simple Linux (Gentoo underneath)", C_OUT)]),
     ("cat ~/.stack", [("C  C++  CUDA  ROCm  ASM  Rust  Zig  Python", C_HI)]),
-    ("ls ~/projects", [("simple-linux  underterm  yt  mcli  underchat  underlay  tui-shim", C_OUT)]),
+    ("ls ~/projects", [("simple-linux  underterm  yt  mcli  underchat  underlay", C_OUT)]),
 ]
 W, CW, FS, LH, TOP, PAD = 760, 9.6, 16, 24, 62, 28
 PROMPT = [("tarilka0gg@gentoo", "#3fb950"), (" ~ ", "#58a6ff"), ("$ ", "#8b949e")]

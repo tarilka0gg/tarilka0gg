@@ -30,10 +30,10 @@
 <text x="220.0" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#8b949e" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="7.53s" fill="freeze"/>$ </text>
 <clipPath id="c3"><rect x="239.2" y="206" width="0" height="26"><animate attributeName="width" from="0" to="124.8" begin="7.53s" dur="0.91s" fill="freeze"/></rect></clipPath>
 <text x="239.2" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e6edf3" clip-path="url(#c3)">ls ~/projects</text>
-<clipPath id="r3_0"><rect x="28" y="230" width="0" height="26"><animate attributeName="width" from="0" to="614.4" begin="8.79s" dur="1.41s" fill="freeze"/></rect></clipPath>
-<text x="28" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#c9d1d9" xml:space="preserve" clip-path="url(#r3_0)">simple-linux  underterm  yt  mcli  underchat  underlay  tui-shim</text>
-<text x="28.0" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#3fb950" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.50s" fill="freeze"/>tarilka0gg@gentoo</text>
-<text x="191.2" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#58a6ff" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.50s" fill="freeze"/> ~ </text>
-<text x="220.0" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#8b949e" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.50s" fill="freeze"/>$ </text>
-<rect x="239.2" y="258" width="9" height="18" fill="#e6edf3" opacity="0"><animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="10.50s" repeatCount="indefinite"/></rect>
+<clipPath id="r3_0"><rect x="28" y="230" width="0" height="26"><animate attributeName="width" from="0" to="518.4" begin="8.79s" dur="1.19s" fill="freeze"/></rect></clipPath>
+<text x="28" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#c9d1d9" xml:space="preserve" clip-path="url(#r3_0)">simple-linux  underterm  yt  mcli  underchat  underlay</text>
+<text x="28.0" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#3fb950" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.28s" fill="freeze"/>tarilka0gg@gentoo</text>
+<text x="191.2" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#58a6ff" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.28s" fill="freeze"/> ~ </text>
+<text x="220.0" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#8b949e" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="10.28s" fill="freeze"/>$ </text>
+<rect x="239.2" y="258" width="9" height="18" fill="#e6edf3" opacity="0"><animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="10.28s" repeatCount="indefinite"/></rect>
 </svg>

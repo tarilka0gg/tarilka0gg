@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal.svg?v=6" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
+<img src="assets/terminal.svg?v=7" alt="tarilka0gg@gentoo: whoami, echo $DISTRO, cat ~/.stack, ls ~/projects" width="760">
 
 <br>
 
@@ -14,7 +14,7 @@
 ## About
 
 I write **Simple Linux**, a small distribution on top of Gentoo, and tools for Linux, mostly in **Rust** and lately in **C**: my own
-terminal, **underterm**, and a family of [terminal apps](#terminal-apps) that draw pictures and video in it: a YouTube player, a
+terminal, **underterm**, and a family of [terminal apps](#what-i-am-building) that draw pictures and video in it: a YouTube player, a
 music player and a Telegram, WhatsApp and Discord client. I also keep notes and write docs about how it all works.
 
 - Gentoo and OpenRC on a laptop I tune myself (kernel, power, GPU), so the tools come from things I actually needed.
@@ -24,42 +24,34 @@ music player and a Telegram, WhatsApp and Discord client. I also keep notes and 
 
 ## What I am building
 
+**Simple Linux**, and a family of terminal apps that bring pictures, video, music and chat into the terminal, light enough to leave
+running. The apps share one idea: crisp letters on top and a finer picture drawn **under** the text with kitty graphics. Each has a
+release archive for Linux x86_64 with what it needs inside.
+
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/tarilka0gg/simple-linux"><img src="https://raw.githubusercontent.com/tarilka0gg/simple-linux/main/docs/img/0.2.33/live-desktop.png" alt="Simple Linux" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim"><img src="https://raw.githubusercontent.com/tarilka0gg/ustan/tui-shim/docs/img/picker.png" alt="tui-shim" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/underchat"><img src="https://raw.githubusercontent.com/tarilka0gg/underchat/master/assets/screens/tour.gif" alt="underchat" width="100%"></a></td>
   </tr>
   <tr>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/simple-linux">Simple Linux</a></b><br><sub>A small Gentoo-based live system: online and offline ISOs, a kernel matched to your hardware, niri and Noctalia.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim">tui-shim</a></b><br><sub>Terminal apps that behave like desktop apps: launchers, icons, palette theming and a file picker for editors.</sub></td>
-  </tr>
-</table>
-
-## Terminal apps
-
-Programs that bring pictures, video, music and chat into the terminal, light enough to leave running. They share one idea:
-crisp letters on top and a finer picture drawn **under** the text with kitty graphics. Each has a release archive for Linux x86_64
-with what it needs inside.
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/tarilka0gg/underchat"><img src="https://raw.githubusercontent.com/tarilka0gg/underchat/master/assets/screens/tour.gif" alt="underchat" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/ytcli"><img src="https://raw.githubusercontent.com/tarilka0gg/ytcli/master/assets/screens/player.png" alt="yt" width="100%"></a></td>
-  </tr>
-  <tr>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/underchat">underchat</a></b> <code>chat</code><br><sub>Telegram, WhatsApp and Discord in one terminal window: pictures, stickers, GIFs, polls, reactions, and voice and video calls. Each network runs in its own helper process (C over TDLib, Go over whatsmeow, C for Discord).</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/ytcli">ytcli</a></b> <code>yt</code><br><sub>Your own YouTube feeds through your browser's login, with 60 fps video drawn in the terminal at about 3 % of one core. Sponsor segments skipped, updates itself.</sub></td>
   </tr>
   <tr>
+    <td width="50%"><a href="https://github.com/tarilka0gg/ytcli"><img src="https://raw.githubusercontent.com/tarilka0gg/ytcli/master/assets/screens/player.png" alt="ytcli" width="100%"></a></td>
     <td width="50%"><a href="https://github.com/tarilka0gg/mcli"><img src="https://raw.githubusercontent.com/tarilka0gg/mcli/main/assets/screens/now-playing.png" alt="mcli" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/underlay"><img src="https://raw.githubusercontent.com/tarilka0gg/underlay/main/docs/over-mini.png" alt="underlay" width="100%"></a></td>
   </tr>
   <tr>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/ytcli">ytcli</a></b> <code>yt</code><br><sub>Your own YouTube feeds through your browser's login, with 60 fps video drawn in the terminal at about 3 % of one core. Sponsor segments skipped, updates itself.</sub></td>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/mcli">mcli</a></b> <code>music</code><br><sub>A music player for your own library and SoundCloud: spinning ASCII covers, synced lyrics, a 5-band equalizer, media keys. Every track you play is kept on disk.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/underlay">underlay</a></b><br><sub>The Rust library under all of them, and a viewer: letters on top, Braille dots or tiny letters drawn under them, in 13 styles, from shared memory when it can.</sub></td>
   </tr>
   <tr>
-    <td colspan="2" valign="top"><a href="https://github.com/tarilka0gg/underterm"><img src="https://raw.githubusercontent.com/tarilka0gg/underterm/master/data/underterm.svg" alt="underterm" width="56" align="left"></a><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>The terminal to run them in: written in C, drawn on the CPU for Wayland and X11, about 23 MB a window and on screen in 50 ms. Kitty graphics from shared memory, ligatures, colour emoji, kitty keyboard protocol, 100,000 lines of scrollback.</sub></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/underlay"><img src="https://raw.githubusercontent.com/tarilka0gg/underlay/main/docs/over-mini.png" alt="underlay" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/tarilka0gg/underterm"><img src="https://raw.githubusercontent.com/tarilka0gg/underterm/master/data/underterm.svg" alt="underterm" width="200"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/underlay">underlay</a></b><br><sub>The Rust library under the terminal apps, and a viewer: letters on top, Braille dots or tiny letters drawn under them, in 13 styles, from shared memory when it can.</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>The terminal to run them in: written in C, drawn on the CPU for Wayland and X11, about 23 MB a window and on screen in 50 ms. Kitty graphics from shared memory, ligatures, colour emoji, kitty keyboard protocol, 100,000 lines of scrollback.</sub></td>
   </tr>
 </table>
 
