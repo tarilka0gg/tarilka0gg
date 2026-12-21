@@ -14,8 +14,9 @@
 ## About
 
 I write **Simple Linux**, a small distribution on top of Gentoo, and the Linux tools around it, mostly in **Rust**: an installer, an app
-installer, an app store for Portage, terminal helpers, a screen streamer. Lately also in **C**: my own terminal, **underterm**, and the
-players that draw video and pictures in it. I also keep notes and write docs about how it all works.
+installer, an app store for Portage, terminal helpers, a screen streamer. Lately also in **C**: my own terminal, **underterm**, and a family of
+[terminal apps](#terminal-apps) that draw pictures and video in it: a YouTube player, a music player and a Telegram, WhatsApp and
+Discord client. I also keep notes and write docs about how it all works.
 
 - Gentoo and OpenRC on a laptop I tune myself (kernel, power, GPU), so the tools come from things I actually needed.
 - Programs in the same family look alike: GTK4 and libadwaita, one language setting, English by default.
@@ -49,13 +50,33 @@ players that draw video and pictures in it. I also keep notes and write docs abo
     <td valign="top"><b><a href="https://github.com/tarilka0gg/ustan/tree/tui-shim">tui-shim</a></b><br><sub>Terminal apps that behave like desktop apps: launchers, icons, palette theming and a file picker for editors.</sub></td>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/Ring-2Zero">Ring-2Zero</a></b><br><sub>A Wayland screen streamer over WebRTC with tile-based diff encoding: your desktop in a browser tab.</sub></td>
   </tr>
+</table>
+
+## Terminal apps
+
+Programs that bring pictures, video, music and chat into the terminal, light enough to leave running. They share one idea:
+crisp letters on top and a finer picture drawn **under** the text with kitty graphics. Each has a release archive for Linux x86_64
+with what it needs inside.
+
+<table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/tarilka0gg/underterm"><img src="https://raw.githubusercontent.com/tarilka0gg/underterm/master/data/underterm.svg" alt="underterm" width="200"></a></td>
-    <td width="50%"><a href="https://github.com/tarilka0gg/ytcli"><img src="https://raw.githubusercontent.com/tarilka0gg/ytcli/master/assets/screens/player.png" alt="ytcli" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/underchat"><img src="https://raw.githubusercontent.com/tarilka0gg/underchat/master/assets/screens/tour.gif" alt="underchat" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/ytcli"><img src="https://raw.githubusercontent.com/tarilka0gg/ytcli/master/assets/screens/player.png" alt="yt" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>A fast, light terminal for Wayland and X11, drawn on the CPU: about 23 MB a window, on screen in 50 ms, kitty graphics from shared memory, 100,000 lines of scrollback.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/ytcli">ytcli</a></b><br><sub>A terminal YouTube player: your feeds through your browser's login, 60 fps video drawn under the text. Release 1.0 comes with its tools packed in.</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/underchat">underchat</a></b> <code>chat</code><br><sub>Telegram, WhatsApp and Discord in one terminal window: pictures, stickers, GIFs, polls, reactions, and voice and video calls. Each network runs in its own helper process (C over TDLib, Go over whatsmeow, C for Discord).</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/ytcli">ytcli</a></b> <code>yt</code><br><sub>Your own YouTube feeds through your browser's login, with 60 fps video drawn in the terminal at about 3 % of one core. Sponsor segments skipped, updates itself.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/tarilka0gg/mcli"><img src="https://raw.githubusercontent.com/tarilka0gg/mcli/main/assets/screens/now-playing.png" alt="mcli" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/tarilka0gg/underlay"><img src="https://raw.githubusercontent.com/tarilka0gg/underlay/main/docs/over-mini.png" alt="underlay" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/mcli">mcli</a></b> <code>music</code><br><sub>A music player for your own library and SoundCloud: spinning ASCII covers, synced lyrics, a 5-band equalizer, media keys. Every track you play is kept on disk.</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/underlay">underlay</a></b><br><sub>The Rust library under all of them, and a viewer: letters on top, Braille dots or tiny letters drawn under them, in 13 styles, from shared memory when it can.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top"><a href="https://github.com/tarilka0gg/underterm"><img src="https://raw.githubusercontent.com/tarilka0gg/underterm/master/data/underterm.svg" alt="underterm" width="56" align="left"></a><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>The terminal to run them in: written in C, drawn on the CPU for Wayland and X11, about 23 MB a window and on screen in 50 ms. Kitty graphics from shared memory, ligatures, colour emoji, kitty keyboard protocol, 100,000 lines of scrollback.</sub></td>
   </tr>
 </table>
 
@@ -97,8 +118,6 @@ company's private repositories, which are counted in the numbers above. In publi
 
 | Repository | What it is | |
 |---|---|---|
-| [**underlay**](https://github.com/tarilka0gg/underlay) | Terminal pictures in two layers: letters on top, Braille dots or tiny letters drawn under them with kitty graphics. Rust library and viewer. | ![stars](https://img.shields.io/github/stars/tarilka0gg/underlay?style=flat-square&color=30363d&labelColor=161b22&label=%E2%98%85) |
-| [**mcli**](https://github.com/tarilka0gg/mcli) | A terminal music player for a local library and SoundCloud, with cover art drawn by underlay. | ![stars](https://img.shields.io/github/stars/tarilka0gg/mcli?style=flat-square&color=30363d&labelColor=161b22&label=%E2%98%85) |
 | [**simple-locale**](https://github.com/tarilka0gg/simple-locale) | One language setting for all my programs: a shared locale.toml, English by default. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-locale?style=flat-square&color=30363d&labelColor=161b22&label=%E2%98%85) |
 | [**simple-linux-binhost**](https://github.com/tarilka0gg/simple-linux-binhost) | Signed binary packages Gentoo's own binhost lacks: niri, Noctalia, ghostty. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-binhost?style=flat-square&color=30363d&labelColor=161b22&label=%E2%98%85) |
 | [**simple-linux-configs**](https://github.com/tarilka0gg/simple-linux-configs) | Clean default configs for niri, Hyprland, Sway, Labwc, MangoWC, dwl and more, paired with Noctalia. | ![stars](https://img.shields.io/github/stars/tarilka0gg/simple-linux-configs?style=flat-square&color=30363d&labelColor=161b22&label=%E2%98%85) |
