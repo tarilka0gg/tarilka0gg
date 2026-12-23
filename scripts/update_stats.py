@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Writes assets/stats.svg: repository, star and follower counts and a language bar for the non-fork repositories of a user.
+"""Writes assets/stats.svg: repositories, stars and followers of a user, forks and private ones counted too, and a language bar
+for those that are not forks.
 Public repositories are read live. Private ones need a token that can see them, which the Action does not have, so run
-`GITHUB_TOKEN=$(gh auth token) update_stats.py --private` locally: it stores only a count and language byte totals (no names)
+`GITHUB_TOKEN=$(gh auth token) update_stats.py --private` locally: it stores only counts and language byte totals (no names)
 in assets/private.json, which the daily run then merges in.   usage: update_stats.py [user] | update_stats.py --private [user]"""
 import json, os, sys, urllib.request
 
@@ -19,6 +20,15 @@ def api(path):
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
+def pages(path):
+    out, n = [], 1
+    while True:
+        part = api(f"{path}&per_page=100&page={n}")
+        out += part
+        if len(part) < 100:
+            return out
+        n += 1
+
 def langs_of(repos):
     out = {}
     for r in repos:
@@ -27,16 +37,16 @@ def langs_of(repos):
     return out
 
 if "--private" in sys.argv:
-    allp = [r for r in api("/user/repos?per_page=100&affiliation=owner") if r["private"] and r["owner"]["login"] == USER]
+    allp = [r for r in pages("/user/repos?affiliation=owner") if r["private"] and r["owner"]["login"] == USER]
     mine = [r for r in allp if not r["fork"]]
-    json.dump({"repos": len(mine), "forks": len(allp) - len(mine), "languages": langs_of(mine)}, open(PRIVATE, "w"), indent=1, sort_keys=True)
+    json.dump({"repos": len(mine), "forks": len(allp) - len(mine), "stars": sum(r["stargazers_count"] for r in allp), "languages": langs_of(mine)}, open(PRIVATE, "w"), indent=1, sort_keys=True)
     print(f"{len(mine)} private repos, {len(allp) - len(mine)} private forks")
     sys.exit(0)
 
 user = api(f"/users/{USER}")
 priv = json.load(open(PRIVATE)) if os.path.exists(PRIVATE) else {"repos": 0, "languages": {}}
 priv_forks = priv.get("forks", 0)
-allpub = api(f"/users/{USER}/repos?per_page=100&type=owner")
+allpub = pages(f"/users/{USER}/repos?type=owner")
 repos = [r for r in allpub if not r["fork"]]
 forks = len(allpub) - len(repos) + priv_forks
 langs = langs_of(repos)
@@ -47,7 +57,9 @@ top = sorted(langs.items(), key=lambda kv: -kv[1])
 shown, rest = top[:6], sum(n for _, n in top[6:])
 if rest:
     shown.append(("Other", rest))
-stars = sum(r["stargazers_count"] for r in repos)
+stars = sum(r["stargazers_count"] for r in allpub) + priv.get("stars", 0)
+private = priv["repos"] + priv_forks
+everything = len(allpub) + private
 
 W, H, PAD = 760, 230, 28
 font = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
@@ -55,7 +67,7 @@ o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
      '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient>',
      f'<clipPath id="bar"><rect x="{PAD}" y="118" width="{W-2*PAD}" height="14" rx="7"/></clipPath></defs>',
      f'<rect width="{W}" height="{H}" rx="14" fill="url(#bg)" stroke="#30363d"/>']
-for i, (label, value) in enumerate([("public repos", len(repos)), ("private repos", priv["repos"]), ("forks", forks), ("stars earned", stars), ("followers", user["followers"])]):
+for i, (label, value) in enumerate([("repositories", everything), ("of them private", private), ("of them forks", forks), ("stars earned", stars), ("followers", user["followers"])]):
     x = PAD + i * 140
     o.append(f'<text x="{x}" y="62" {font} font-size="38" font-weight="700" fill="#e6edf3">{value}</text>')
     o.append(f'<text x="{x}" y="86" {font} font-size="14" fill="#8b949e">{label}</text>')
@@ -93,4 +105,4 @@ if a in txt and b in txt:
     import datetime, re
     txt = re.sub(r"assets/stats\.svg(\?v=[\w-]*)?", "assets/stats.svg?v=" + datetime.date.today().isoformat(), txt)
     open(rd, "w").write(txt)
-print(f"{len(repos)} repos, {stars} stars, {user['followers']} followers; " + ", ".join(f"{k} {100*v/total:.0f}%" for k, v in shown))
+print(f"{everything} repos ({private} private, {forks} forks), {stars} stars, {user['followers']} followers; " + ", ".join(f"{k} {100*v/total:.0f}%" for k, v in shown))

@@ -1,24 +1,25 @@
 {
  "forks": 0,
  "languages": {
-  "Assembly": 62540,
-  "C": 111642780,
-  "C++": 19856544,
-  "CSS": 10282,
-  "Cuda": 5232939,
+  "Assembly": 654639,
+  "C": 112121425,
+  "C++": 21454916,
+  "CSS": 8174,
+  "Cuda": 6244898,
   "Dockerfile": 659,
-  "HTML": 24746,
-  "JavaScript": 9203,
-  "Kotlin": 509072,
+  "HTML": 13863,
+  "JavaScript": 29504,
+  "Kotlin": 548288,
   "Linker Script": 11301,
-  "Makefile": 135946,
-  "NASL": 12123,
+  "Makefile": 140730,
+  "NASL": 19094,
   "PLpgSQL": 8118,
-  "Pawn": 16014,
-  "Python": 5294931,
-  "Rust": 1256988,
-  "Shell": 1001412,
-  "Zig": 368624
+  "Pawn": 16238,
+  "Python": 6330979,
+  "Rust": 1617687,
+  "Shell": 2058198,
+  "Zig": 382007
  },
- "repos": 6
+ "repos": 9,
+ "stars": 7
 }
