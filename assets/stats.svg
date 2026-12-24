@@ -2,31 +2,31 @@
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
 <clipPath id="bar"><rect x="28" y="118" width="704" height="14" rx="7"/></clipPath></defs>
 <rect width="760" height="230" rx="14" fill="url(#bg)" stroke="#30363d"/>
-<text x="28" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">33</text>
+<text x="28" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">34</text>
 <text x="28" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">repositories</text>
 <text x="168" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">9</text>
 <text x="168" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">of them private</text>
 <text x="308" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">7</text>
 <text x="308" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">of them forks</text>
-<text x="448" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">203</text>
+<text x="448" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">205</text>
 <text x="448" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">stars earned</text>
 <text x="588" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">17</text>
 <text x="588" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">followers</text>
-<rect x="28.0" y="118" width="501.2" height="14" fill="#555555" clip-path="url(#bar)"/>
-<rect x="529.2" y="118" width="95.0" height="14" fill="#f34b7d" clip-path="url(#bar)"/>
-<rect x="624.2" y="118" width="28.9" height="14" fill="#3572A5" clip-path="url(#bar)"/>
-<rect x="653.1" y="118" width="28.8" height="14" fill="#dea584" clip-path="url(#bar)"/>
-<rect x="681.9" y="118" width="27.6" height="14" fill="#76b900" clip-path="url(#bar)"/>
-<rect x="709.5" y="118" width="12.3" height="14" fill="#89e051" clip-path="url(#bar)"/>
-<rect x="721.8" y="118" width="10.2" height="14" fill="#8b949e" clip-path="url(#bar)"/>
+<rect x="28.0" y="118" width="498.5" height="14" fill="#555555" clip-path="url(#bar)"/>
+<rect x="526.5" y="118" width="94.5" height="14" fill="#f34b7d" clip-path="url(#bar)"/>
+<rect x="621.0" y="118" width="32.3" height="14" fill="#dea584" clip-path="url(#bar)"/>
+<rect x="653.2" y="118" width="28.8" height="14" fill="#3572A5" clip-path="url(#bar)"/>
+<rect x="682.0" y="118" width="27.5" height="14" fill="#76b900" clip-path="url(#bar)"/>
+<rect x="709.4" y="118" width="12.2" height="14" fill="#89e051" clip-path="url(#bar)"/>
+<rect x="721.7" y="118" width="10.3" height="14" fill="#8b949e" clip-path="url(#bar)"/>
 <circle cx="34" cy="161" r="6" fill="#555555"/>
-<text x="46" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">C 71.2%</text>
+<text x="46" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">C 70.8%</text>
 <circle cx="212" cy="161" r="6" fill="#f34b7d"/>
-<text x="224" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">C++ 13.5%</text>
-<circle cx="390" cy="161" r="6" fill="#3572A5"/>
-<text x="402" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">Python 4.1%</text>
-<circle cx="568" cy="161" r="6" fill="#dea584"/>
-<text x="580" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">Rust 4.1%</text>
+<text x="224" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">C++ 13.4%</text>
+<circle cx="390" cy="161" r="6" fill="#dea584"/>
+<text x="402" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">Rust 4.6%</text>
+<circle cx="568" cy="161" r="6" fill="#3572A5"/>
+<text x="580" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">Python 4.1%</text>
 <circle cx="34" cy="187" r="6" fill="#76b900"/>
 <text x="46" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9">Cuda 3.9%</text>
 <circle cx="212" cy="187" r="6" fill="#89e051"/>
