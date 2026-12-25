@@ -73,7 +73,7 @@ release archive for Linux x86_64 with what it needs inside.
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-24" alt="public and private repositories, stars, followers and the languages I use" width="760">
+<img src="assets/stats.svg?v=2026-12-25" alt="public and private repositories, stars, followers and the languages I use" width="760">
 
 </div>
 
