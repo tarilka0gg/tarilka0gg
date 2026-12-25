@@ -51,7 +51,7 @@ release archive for Linux x86_64 with what it needs inside.
   </tr>
   <tr>
     <td valign="top"><b><a href="https://github.com/tarilka0gg/underlay">underlay</a></b><br><sub>The Rust library under the terminal apps, and a viewer: letters on top, Braille dots or tiny letters drawn under them, in 13 styles, from shared memory when it can.</sub></td>
-    <td valign="top"><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>The terminal to run them in: written in C, drawn on the CPU for Wayland and X11, about 11 MB a window, 5 ms from key press to picture, <a href="https://github.com/tarilka0gg/underterm#compared-with-other-terminals">measured against six other terminals</a>. Kitty graphics from shared memory, video without copies, ligatures, colour emoji, kitty keyboard protocol, 100,000 lines of scrollback.</sub></td>
+    <td valign="top"><b><a href="https://github.com/tarilka0gg/underterm">underterm</a></b><br><sub>The terminal to run them in: written in C, drawn on the CPU for Wayland and X11, 5 to 6 MB for a new window and about 10 MB after a lot of output, 5 ms from key press to picture, <a href="https://github.com/tarilka0gg/underterm#compared-with-other-terminals">measured against six other terminals</a>. Kitty graphics from shared memory, video without copies, ligatures, colour emoji, kitty keyboard protocol, 100,000 lines of scrollback.</sub></td>
   </tr>
 </table>
 
