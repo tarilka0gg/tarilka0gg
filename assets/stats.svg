@@ -8,13 +8,13 @@
 <text x="168" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">of them private</text>
 <text x="308" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">0</text>
 <text x="308" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">of them forks</text>
-<text x="448" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">219</text>
+<text x="448" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">249</text>
 <text x="448" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">stars earned</text>
-<text x="588" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">22</text>
+<text x="588" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" font-weight="700" fill="#e6edf3">32</text>
 <text x="588" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">followers</text>
-<rect x="28.0" y="118" width="497.8" height="14" fill="#555555" clip-path="url(#bar)"/>
-<rect x="525.8" y="118" width="94.2" height="14" fill="#f34b7d" clip-path="url(#bar)"/>
-<rect x="619.9" y="118" width="33.4" height="14" fill="#dea584" clip-path="url(#bar)"/>
+<rect x="28.0" y="118" width="497.7" height="14" fill="#555555" clip-path="url(#bar)"/>
+<rect x="525.7" y="118" width="94.2" height="14" fill="#f34b7d" clip-path="url(#bar)"/>
+<rect x="619.9" y="118" width="33.5" height="14" fill="#dea584" clip-path="url(#bar)"/>
 <rect x="653.4" y="118" width="28.7" height="14" fill="#3572A5" clip-path="url(#bar)"/>
 <rect x="682.1" y="118" width="27.4" height="14" fill="#76b900" clip-path="url(#bar)"/>
 <rect x="709.5" y="118" width="12.2" height="14" fill="#89e051" clip-path="url(#bar)"/>
